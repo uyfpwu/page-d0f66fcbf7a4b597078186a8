@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "54ab6ab480ee699783434e0e",
+  "owner": "uyfpwu",
+  "repo": "page-d0f66fcbf7a4b597078186a8",
+  "title": "durgan",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d0f66fcbf7a4b597078186a8",
+      "a": "durgan",
+      "b": "2027最新官网",
+      "entity": "durgan",
+      "brand": "durgan",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "699a2705a21a132f07773e862f92237d0829d76fc40bc545638387403a1a5444",
+      "content": {
+        "primary_entity": "durgan",
+        "keyword1": "durgan",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择客户端：Windows、macOS、Android、iOS 与路由器各有适配版本。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐后即可配置订阅，开启 durgan 加速体验。",
+          "AI_CLOSING_TITLE": "选择 durgan 加速方案",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅：基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备并带 IPLC 专线优化；团队版每月 1000GB、支持 20 台设备与定制路由。不同设备可分别安装对应客户端并导入订阅，按年付可节省两个月以上费用。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度快速定位合适方案。",
+          "AI_FEATURES_TITLE": "特点速览",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 适合个人，旗舰版 300GB 带 IPLC 专线，团队版 1000GB 支持定制路由。",
+          "AI_FEATURE_TITLE_1": "套餐按需选择",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线，按日常设备数量选择即可。",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更实惠。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到配置订阅的过程。",
+          "AI_GUIDE_TITLE": "使用指南",
+          "AI_HERO_INTRO": "durgan 是面向需要海外网络加速的用户提供的订阅服务，提供基础版、旗舰版与团队版三档套餐，覆盖每月 100GB 到 1000GB 流量与 3 到 20 台设备同时在线，并支持 Windows、macOS、Android、iOS 等常见平台客户端接入。",
+          "AI_HERO_SUBTITLE": "多档订阅匹配不同设备规模",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "按设备数量选择在线额度",
+          "AI_HIGHLIGHT_3": "年付方案更划算",
+          "AI_PLANS_INTRO": "基础版适合单人或少量设备，旗舰版增加 IPLC 专线与流媒体解锁，团队版提供大流量与定制路由；按月或按年订阅均可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量需求，在基础版、旗舰版和团队版中选择订阅周期与档位。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认设备系统与套餐要求的在线设备数量、流量额度是否匹配，再决定月付或年付。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应设备安装适配客户端，按客户端文档导入订阅地址即可开始使用加速服务。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "durgan 加速订阅",
+          "AI_FAQ_TITLE": "常见问答",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "durgan 套餐的流量用完后会怎样？",
+          "AI_FAQ_ANSWER_1": "月付套餐在当月流量耗尽后暂停加速服务，可升级档位或等待下月流量重置。年付用户可在周期内按套餐说明申请重置。",
+          "AI_FAQ_QUESTION_2": "支持同时在线的设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。同一时间超出限制会连接失败。",
+          "AI_FAQ_QUESTION_3": "订阅链接可以导入哪些客户端？",
+          "AI_FAQ_ANSWER_3": "订阅链接可导入 Clash、Shadowrocket、v2rayN 等主流客户端，具体兼容情况请查阅对应客户端的订阅导入说明。",
+          "AI_FAQ_QUESTION_4": "旗舰版与团队版的线路有什么区别？",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线游戏加速优化，团队版在此基础上提供 VIP 专属高带宽节点，并支持企业定制路由。",
+          "AI_FAQ_QUESTION_5": "年付套餐比月付能节省多少？",
+          "AI_FAQ_ANSWER_5": "基础版年付 ¥150 相当于月均约 ¥12.5，旗舰版年付 ¥350 相当于月均约 ¥29.2，团队版年付 ¥850 相当于月均约 ¥70.8。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--9kqu2hzw4cbral77d.com",
+    "host": "xn--9kqu2hzw4cbral77d.com"
+  },
+  "file_hashes": {
+    "index.html": "94b1e4ead16a4afe546446624b93b691f33786e88f320867461eed5a61c80de1",
+    "sitemap.xml": "e3eef7b93ba25df0cc0a134177d40c84f09b07e94f9922157b27715a264078a4",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e3760d51678e291750da38209fadd07826a66c34132d36e34fc4f1cd3031d442",
+    "robots.txt": "f4bae930a9ef764de6860d813f6f13ef4ac716e64c8bb83252ad4fc46d4850e6",
+    "705ad517742233e27f4acc1cfd8bd08d.txt": "01f0b1d827178d89bdf9e9f986714a08c8386100a6a03a57299eb337a35e05dc"
+  },
+  "revision": "1ba4d4c75a451810fae5c96938a771f9699ee2f5f2f7c6ed7b2886d6d233fbe1"
+}
